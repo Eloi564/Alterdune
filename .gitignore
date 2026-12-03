@@ -1,0 +1,23 @@
+.vs/
+*.suo
+*.user
+*.db
+*.opendb
+*.ipch
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+Generated Files/
+*.tlog
+*.log
+*.recipe
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.lastbuildstate
+packages/
+*.pfx
+*.snk
